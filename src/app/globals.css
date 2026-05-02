@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #1C1C1C;
+  --color-foreground: #F5F0E8;
+  --color-gold: #C9A96E;
+  --color-muted: #6B6B6B;
+
+  --font-cormorant: var(--font-cormorant);
+  --font-jetbrains: var(--font-jetbrains);
+  --font-dm-sans: var(--font-dm-sans);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  overflow-x: hidden;
+}
